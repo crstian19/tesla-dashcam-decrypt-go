@@ -1,5 +1,23 @@
 # Changelog
 
+## [v0.1.5](https://github.com/crstian19/tesla-dashcam-decrypt-go/releases/tag/v0.1.5)
+
+[Compare to previous version](https://github.com/crstian19/tesla-dashcam-decrypt-go/compare/v0.1.4...v0.1.5)
+
+### Security
+
+Built with Go 1.27.5, which fixes standard library vulnerabilities in `net/http`, `net/http/internal/http2` and `encoding/json` ([GO-2026-7038](https://pkg.go.dev/vuln/GO-2026-7038), [GO-2026-7049](https://pkg.go.dev/vuln/GO-2026-7049), [GO-2026-7051](https://pkg.go.dev/vuln/GO-2026-7051), [GO-2026-7052](https://pkg.go.dev/vuln/GO-2026-7052)).
+
+### Bug Fixes
+
+- **deps**: update module charm.land/bubbletea/v2 to v2.1.3 (#31) ([44a90a8](https://github.com/crstian19/tesla-dashcam-decrypt-go/commit/44a90a8c69add054249bea5c4495a9759cd14dba))
+- **deps**: update module charm.land/bubbletea/v2 to v2.2.0 (#33) ([9494eee](https://github.com/crstian19/tesla-dashcam-decrypt-go/commit/9494eeed6f9af89bb8f82e326373bc543924198b))
+- **deps**: update module charm.land/fang/v2 to v2.1.0 (#38) ([51d5d46](https://github.com/crstian19/tesla-dashcam-decrypt-go/commit/51d5d460417f8b74224e2149fe710f68e555f899))
+- **deps**: update module github.com/golangci/golangci-lint/v2 to v2.16.0 (#41) ([80a5412](https://github.com/crstian19/tesla-dashcam-decrypt-go/commit/80a5412807cb522324b870da921e32230068cb0a))
+- **deps**: update module golang.org/x/vuln to v1.11.0 (#43) ([b556880](https://github.com/crstian19/tesla-dashcam-decrypt-go/commit/b556880cbb07aaf3d6b8bfa1d93dbc66f10f4183))
+- **deps**: update module charm.land/bubbletea/v2 to v2.4.1 (#40) ([ca715a8](https://github.com/crstian19/tesla-dashcam-decrypt-go/commit/ca715a8e581afcbe5a0514892cdf630e0e01caa0))
+- **deps**: update module golang.org/x/term to v0.49.0 (#42) ([0f3e34d](https://github.com/crstian19/tesla-dashcam-decrypt-go/commit/0f3e34dd7acfe4757bcb722e1903b142fc4b011a))
+
 ## [v0.1.4](https://github.com/crstian19/tesla-dashcam-decrypt-go/releases/tag/v0.1.4)
 
 [Compare to previous version](https://github.com/crstian19/tesla-dashcam-decrypt-go/compare/v0.1.3...v0.1.4)
