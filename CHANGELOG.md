@@ -1,5 +1,13 @@
 # Changelog
 
+## [v0.1.6](https://github.com/crstian19/tesla-dashcam-decrypt-go/releases/tag/v0.1.6)
+
+[Compare to previous version](https://github.com/crstian19/tesla-dashcam-decrypt-go/compare/v0.1.5...v0.1.6)
+
+### Bug Fixes
+
+- **deps**: update charm (#44) ([26133bd](https://github.com/crstian19/tesla-dashcam-decrypt-go/commit/26133bd509f9de496831aa94f8b9c5c72437a48b))
+
 ## [v0.1.5](https://github.com/crstian19/tesla-dashcam-decrypt-go/releases/tag/v0.1.5)
 
 [Compare to previous version](https://github.com/crstian19/tesla-dashcam-decrypt-go/compare/v0.1.4...v0.1.5)
